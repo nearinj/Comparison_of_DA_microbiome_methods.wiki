@@ -50,3 +50,4 @@ ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage fol
 `newgrp docker`
 
 # Running Docker Image
+### Pull the docker image from DockerHub
