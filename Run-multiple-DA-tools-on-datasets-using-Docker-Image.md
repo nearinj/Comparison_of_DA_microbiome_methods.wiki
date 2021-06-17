@@ -1,6 +1,6 @@
 Welcome to the Comparison_of_DA_microbiome_methods wiki!
 
-This page describes the use of a Docker image containing multiple microbiome Differential Analysis tools. If you have a working version of Docker installed on your system, you can jump to "Running multiple DA tools with Docker Image"
+This page describes the use of a Docker image containing multiple microbiome Differential Analysis tools. If you have a working version of Docker installed on your system, you can jump to ["Running multiple DA tools with Docker Image"](https://github.com/nearinj/Comparison_of_DA_microbiome_methods/wiki/Run-multiple-DA-tools-on-datasets-using-Docker-Image#Running-docker-image)
 
 
 
@@ -49,4 +49,4 @@ ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage fol
 ### Change to the new group; You can also logout and login again
 `newgrp docker`
 
-
+# Running Docker Image
