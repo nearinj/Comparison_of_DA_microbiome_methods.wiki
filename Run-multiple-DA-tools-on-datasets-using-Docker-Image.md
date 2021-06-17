@@ -38,7 +38,7 @@ ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage fol
 
 `sudo systemctl restart docker`
 
-### Check the change in directory by doing the following: It should now point to "/path/to/new/docker_storage folder"  
+ ### Check the change in directory by doing the following: It should now point to "/path/to/new/docker_storage folder"  
 `docker info|grep -P "Docker Root Dir"`
 
 ##  === Tip to run docker without sudo everytime ===
@@ -51,3 +51,7 @@ ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage fol
 
 # Running Docker Image
 ### Pull the docker image from DockerHub
+`docker pull dockerdkd/hackathon2021`
+
+This image can be used in two different ways.
+1. For running the DA tools on any given individual dataset
