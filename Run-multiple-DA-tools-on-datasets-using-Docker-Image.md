@@ -1,6 +1,8 @@
 Welcome to the Comparison_of_DA_microbiome_methods wiki!
 
-This page describes the use of a Docker image containing multiple microbiome Differential Analysis tools
+This page describes the use of a Docker image containing multiple microbiome Differential Analysis tools. If you have a working version of Docker installed on your system, you can jump to "Running multiple DA tools with Docker Image"
+
+
 
 # Installing Docker
 Docker can be installed on Linux, Mac as well as Windows. Here are a few links to install Docker on these operating systems
@@ -38,5 +40,13 @@ ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage fol
 
 ### Check the change in directory by doing the following: It should now point to "/path/to/new/docker_storage folder"  
 `docker info|grep -P "Docker Root Dir"`
+
+##  === Tip to run docker without sudo everytime ===
+### Add a user group docker
+`sudo groupadd docker`
+### Add the current user to this group
+`sudo gpasswd -a $USER docker`
+### Change to the new group; You can also logout and login again
+`newgrp docker`
 
 
