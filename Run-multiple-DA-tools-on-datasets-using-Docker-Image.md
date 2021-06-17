@@ -5,11 +5,37 @@ This page describes the use of a Docker image containing multiple microbiome Dif
 # Installing Docker
 Docker can be installed on Linux, Mac as well as Windows. Here are a few links to install Docker on these operating systems
 
-## For Installation on Ubuntu Linux
+### For Installation on Ubuntu Linux
 [https://docs.docker.com/engine/install/ubuntu/](https://docs.docker.com/engine/install/ubuntu/)
 
-## For Installation on Windows
+### For Installation on Windows
 [https://docs.docker.com/docker-for-windows/install/](https://docs.docker.com/docker-for-windows/install/)
 
-## For Installation on MacOS
+### For Installation on MacOS
 [https://docs.docker.com/docker-for-mac/install/](https://docs.docker.com/docker-for-mac/install/)
+
+# Tips for setting up Docker on Ubuntu
+## === Tip to change the docker installation directory (where it stores the generated image) from the default / ===
+On Ubuntu, by default, Docker is installed in the "/" folder. Building or pulling and using Docker Images occupies a sizable amount of harddrive space and by default, all these files end up in the "/" area. This runs the risk of clogging up the "/" areaWe will use systemd from Ubuntu to control Docker behaviour
+
+### Create a docker.service.d folder in /etc/systemd                
+`sudo mkdir -p /etc/systemd/system/docker.service.d`
+
+### Create a config file for controlling Docker; Open a new file in an editor such as nano
+`sudo nano /etc/systemd/system/docker.service.d/docker-storage.conf`
+
+### paste the following lines in the docker-storage.conf file using an editor (E.g nano)
+``` 
+[Service]
+ExecStart=
+ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage folder"
+```
+### REstart the docker service
+`sudo systemctl daemon-reload`
+
+`sudo systemctl restart docker`
+
+### Check the change in directory by doing the following: It should now point to "/path/to/new/docker_storage folder"  
+`docker info|grep -P "Docker Root Dir"`
+
+
