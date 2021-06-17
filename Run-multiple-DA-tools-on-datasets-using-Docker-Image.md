@@ -16,7 +16,8 @@ Docker can be installed on Linux, Mac as well as Windows. Here are a few links t
 
 # Tips for setting up Docker on Ubuntu
 ## === Tip to change the docker installation directory (where it stores the generated image) from the default / ===
-On Ubuntu, by default, Docker is installed in the "/" folder. Building or pulling and using Docker Images occupies a sizable amount of harddrive space and by default, all these files end up in the "/" area. This runs the risk of clogging up the "/" areaWe will use systemd from Ubuntu to control Docker behaviour
+On Ubuntu, by default, Docker is installed in the "/" folder. Building or pulling and using Docker Images occupies a sizable amount of harddrive space and by default, all these files end up in the "/" area. This runs the risk of clogging up the "/" area. The following is a protocol to change the default storage in Docker from "/" to another folder on a partition that has sufficient space. 
+We will use systemd from Ubuntu to control Docker behaviour
 
 ### Create a docker.service.d folder in /etc/systemd                
 `sudo mkdir -p /etc/systemd/system/docker.service.d`
