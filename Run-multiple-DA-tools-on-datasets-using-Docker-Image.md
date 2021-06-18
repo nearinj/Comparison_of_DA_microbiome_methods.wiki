@@ -53,7 +53,10 @@ ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage fol
 ### Pull the docker image from DockerHub
 `docker pull dockerdkd/hackathon2021`
 
-This image can be used in three different ways.
+This image can be used in three different ways:
+
 1. Running all the DA tools on any given individual dataset
 2. Running all the DA tools on all the datasets available at [https://figshare.com/articles/dataset/16S_rRNA_Microbiome_Datasets/14531724](https://figshare.com/articles/dataset/16S_rRNA_Microbiome_Datasets/14531724)
-3. Running all the analyses script mentioned in 
+3. Running all the analyses scripts mentioned in Nearing et al., 2021 [https://www.biorxiv.org/content/10.1101/2021.05.10.443486v1](https://www.biorxiv.org/content/10.1101/2021.05.10.443486v1)
+
+## Running all the DA tools on any given individual dataset
