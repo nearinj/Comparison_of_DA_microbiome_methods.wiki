@@ -65,17 +65,21 @@ This command assumes that for any given dataset a minimum of three files are pre
 * $DATASETTAG_meta.tsv - the metadata table
 * $DATASETTAG_genus_table_rare.tsv - the rarefied ASV table at the genus level
 
-```mkdir DAtools_output
+```
+mkdir DAtools_output
 
-docker run --user root -it -e "DATASETTAG=ArcticFreshwaters" -e "DEPTH=2000" -e "FILTER=0.1" -v $PWD/Hackathon/Studies/ArcticFreshwaters/:/home/hackathonuser/Input_data -v $PWD/DATools_output/:/home/hackathonuser/output dockerdkd/hackathon2021:latest```
+docker run --user root -it -e "DATASETTAG=ArcticFreshwaters" -e "DEPTH=2000" -e "FILTER=0.1" -v $PWD/Hackathon/Studies/ArcticFreshwaters/:/home/hackathonuser/Input_data -v $PWD/DATools_output/:/home/hackathonuser/output dockerdkd/hackathon2021:latest
+```
 
 In the above example, we used the Docker container to run all the DA tools on the ArcticFreshwaters dataset using a rarefaction depth of 2000 and a occurrence filter of 0,1 percent for removing taxa contributing <= 0.1 percent of total
 
 By default, the output files generated will be under the ownership of "root". so we need to change the ownership of the output folder
 
-```chown -R <$USER> DAtools
+```
+chown -R <$USER> DAtools
 
-chgrp -R <$USER> DAtools```
+chgrp -R <$USER> DAtools
+```
 
 
 
