@@ -50,7 +50,7 @@ ExecStart=/usr/bin/dockerd -H fd:// --data-root="/path/to/new/docker_storage fol
 `newgrp docker`
 
 # Running Docker Image
-### Pull the docker image from DockerHub
+## Pull the docker image from DockerHub
 `docker pull dockerdkd/hackathon2021`
 
 This image can be used in three different ways:
@@ -81,5 +81,5 @@ chown -R <$USER> DAtools
 chgrp -R <$USER> DAtools
 ```
 
-
+## 
 
